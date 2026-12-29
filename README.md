@@ -61,6 +61,7 @@ Launch platforms, software directories, and communities are an easy way to get t
 - [OpenAlternative](https://openalternative.co/)
 - [LibHunt](https://www.libhunt.com/)
 - [SaaSHub](https://www.saashub.com/)
+- [StartupPerks](https://startupperks.co/list-your-program)
 - [SaaS Genius](https://www.saasgenius.com/free-listing)
 - [G2](https://www.g2.com/)
 - [TrustPilot](https://www.trustpilot.com/)
